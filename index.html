@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Redfern Dog Resort - Premium Dog Boarding & Daycare Since 1972</title>
+    <meta name="description" content="Redfern Dog Resort offers premium dog boarding and daycare services in Peterborough, ON. Serving the community since 1972 with 2.5 lush acres and expert care.">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <div class="logo-icon">
+                    <svg viewBox="0 0 60 60" class="dog-logo">
+                        <circle cx="30" cy="25" r="12" fill="#6B7C32"/>
+                        <ellipse cx="26" cy="22" rx="2" ry="3" fill="#fff"/>
+                        <ellipse cx="34" cy="22" rx="2" ry="3" fill="#fff"/>
+                        <circle cx="26" cy="22" r="1" fill="#333"/>
+                        <circle cx="34" cy="22" r="1" fill="#333"/>
+                        <ellipse cx="30" cy="28" rx="1.5" ry="2" fill="#333"/>
+                        <path d="M28 30 Q30 32 32 30" stroke="#333" stroke-width="1.5" fill="none"/>
+                        <ellipse cx="20" cy="18" rx="4" ry="6" fill="#6B7C32"/>
+                        <ellipse cx="40" cy="18" rx="4" ry="6" fill="#6B7C32"/>
+                        <ellipse cx="30" cy="40" rx="8" ry="4" fill="#6B7C32"/>
+                    </svg>
+                </div>
+                <div class="logo-text">
+                    <span class="logo-main">Redfern</span>
+                    <span class="logo-sub">Dog Resort</span>
+                </div>
+            </div>
+            <div class="nav-menu" id="navMenu">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#pricing" class="nav-link">Pricing</a>
+                <a href="#reviews" class="nav-link">Reviews</a>
+                <a href="#contact" class="nav-link">Contact</a>
+                <a href="#contact" class="nav-cta">Book Now</a>
+            </div>
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <div class="floating-paws">
+                <div class="paw paw-1">🐾</div>
+                <div class="paw paw-2">🐾</div>
+                <div class="paw paw-3">🐾</div>
+                <div class="paw paw-4">🐾</div>
+                <div class="paw paw-5">🐾</div>
+            </div>
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        <span class="title-line-1">Unleash Joy at</span>
+                        <span class="title-line-2">Redfern Resort</span>
+                    </h1>
+                    <p class="hero-subtitle">Premium Dog Boarding & Daycare Since 1972</p>
+                    <p class="hero-description">
+                        Providing a safe and nurturing environment for your beloved dogs with 2.5 lush acres, 
+                        200+ acres of private trails, and 24-hour supervision by our experienced team.
+                    </p>
+                    <div class="hero-buttons">
+                        <button class="btn btn-primary" onclick="scrollToSection('contact')">Book Now</button>
+                        <button class="btn btn-secondary" onclick="scrollToSection('about')">Learn More</button>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <span class="stat-number">50+</span>
+                            <span class="stat-label">Years Experience</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">2.5</span>
+                            <span class="stat-label">Lush Acres</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">24/7</span>
+                            <span class="stat-label">Supervision</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="image-container">
+                        <img src="https://images.pexels.com/photos/1108099/pexels-photo-1108099.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Happy dogs playing at Redfern Dog Resort" class="hero-img">
+                        <div class="image-decorations">
+                            <div class="decoration decoration-1"></div>
+                            <div class="decoration decoration-2"></div>
+                            <div class="decoration decoration-3"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Making a Difference, One Paw at a Time</h2>
+                <p class="section-subtitle">
+                    At Redfern Resort, we've proudly been a part of the local community since 1972, 
+                    providing a safe and nurturing environment for your beloved dogs.
+                </p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <div class="about-card">
+                        <div class="card-icon">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 2C13.1 2 14 2.9 14 4C14 5.1 13.1 6 12 6C10.9 6 10 5.1 10 4C10 2.9 10.9 2 12 2ZM21 9V7L15 1L13.5 2.5L16.17 5.17L14.24 7.1L15.66 8.52L17.59 6.59L18.42 7.41V9H21ZM1 9H3.57L4.41 8.15L6.34 10.08L7.76 8.66L5.83 6.73L8.5 4.06L7 2.55L1 8.55V9ZM8.5 12.5C9.61 12.5 10.5 11.61 10.5 10.5C10.5 9.39 9.61 8.5 8.5 8.5C7.39 8.5 6.5 9.39 6.5 10.5C6.5 11.61 7.39 12.5 8.5 12.5ZM15.5 12.5C16.61 12.5 17.5 11.61 17.5 10.5C17.5 9.39 16.61 8.5 15.5 8.5C14.39 8.5 13.5 9.39 13.5 10.5C13.5 11.61 14.39 12.5 15.5 12.5Z"/>
+                            </svg>
+                        </div>
+                        <h3>The Redfern Advantage</h3>
+                        <p>Tanya and Todd will be your on-hands hosts for your fur babies while they stay with us. The utmost care and love will be given to your beloved pet.</p>
+                    </div>
+                    <div class="about-card">
+                        <div class="card-icon">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M12,4C16.41,4 20,7.59 20,12C20,16.41 16.41,20 12,20C7.59,20 4,16.41 4,12C4,7.59 7.59,4 12,4M12,6A6,6 0 0,0 6,12A6,6 0 0,0 12,18A6,6 0 0,0 18,12A6,6 0 0,0 12,6M12,8A4,4 0 0,1 16,12A4,4 0 0,1 12,16A4,4 0 0,1 8,12A4,4 0 0,1 12,8Z"/>
+                            </svg>
+                        </div>
+                        <h3>24/7 Supervision</h3>
+                        <p>We offer a clean, fun environment that is fully supervised 24 hours a day, ensuring your pet's safety and happiness at all times.</p>
+                    </div>
+                    <div class="about-card">
+                        <div class="card-icon">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M6.5,12C7.89,12 9,13.11 9,14.5C9,15.89 7.89,17 6.5,17C5.11,17 4,15.89 4,14.5C4,13.11 5.11,12 6.5,12M6.5,10A4.5,4.5 0 0,0 2,14.5A4.5,4.5 0 0,0 6.5,19A4.5,4.5 0 0,0 11,14.5A4.5,4.5 0 0,0 6.5,10M17.5,12C18.89,12 20,13.11 20,14.5C20,15.89 18.89,17 17.5,17C16.11,17 15,15.89 15,14.5C15,13.11 16.11,12 17.5,12M17.5,10A4.5,4.5 0 0,0 13,14.5A4.5,4.5 0 0,0 17.5,19A4.5,4.5 0 0,0 22,14.5A4.5,4.5 0 0,0 17.5,10Z"/>
+                            </svg>
+                        </div>
+                        <h3>Active Lifestyle</h3>
+                        <p>We offer a stimulating environment with the majority of their stay spent outside enjoying fresh air, socializing and lots of exercise.</p>
+                    </div>
+                </div>
+                <div class="about-features">
+                    <div class="feature-grid">
+                        <div class="feature-item">
+                            <div class="feature-number">NEW</div>
+                            <h4>State-of-the-Art Facility</h4>
+                            <p>Fully heated and air conditioned facility</p>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-number">2.5</div>
+                            <h4>Lush Acres</h4>
+                            <p>Fully fenced and perfect for dogs of all ages and sizes</p>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-number">200+</div>
+                            <h4>Acres of Trails</h4>
+                            <p>Private trails for endless canine adventures</p>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-number">24/7</div>
+                            <h4>Private Rooms</h4>
+                            <p>A puppy paradise away from home with supervision</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Services</h2>
+                <p class="section-subtitle">
+                    Redfern Resort offers a safe, fun, and engaging environment where your pup 
+                    can socialize, stay active, and enjoy plenty of attention while you're away.
+                </p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12,3L2,12H5V20H19V12H22L12,3M12,8.75A2.25,2.25 0 0,1 14.25,11A2.25,2.25 0 0,1 12,13.25A2.25,2.25 0 0,1 9.75,11A2.25,2.25 0 0,1 12,8.75M12,15C13.5,15 16.5,15.75 16.5,17.25V18H7.5V17.25C7.5,15.75 10.5,15 12,15Z"/>
+                        </svg>
+                    </div>
+                    <h3>Dog Boarding</h3>
+                    <p>Private rooms with 24-hour supervision. Your pup gets individual attention and care in our state-of-the-art facility.</p>
+                    <div class="service-features">
+                        <span class="feature-tag">Private Rooms</span>
+                        <span class="feature-tag">24/7 Care</span>
+                        <span class="feature-tag">Daily Exercise</span>
+                    </div>
+                    <div class="service-price">Starting at $80/day</div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M15.5,8A1.5,1.5 0 0,1 17,9.5A1.5,1.5 0 0,1 15.5,11A1.5,1.5 0 0,1 14,9.5A1.5,1.5 0 0,1 15.5,8M8.5,8A1.5,1.5 0 0,1 10,9.5A1.5,1.5 0 0,1 8.5,11A1.5,1.5 0 0,1 7,9.5A1.5,1.5 0 0,1 8.5,8M12,17.5C9.67,17.5 7.69,16.04 6.89,14H17.11C16.31,16.04 14.33,17.5 12,17.5Z"/>
+                        </svg>
+                    </div>
+                    <h3>Dog Daycare</h3>
+                    <p>Fun-filled days with socialization, exercise, and activities. Perfect for working pet parents who want their dogs happy and active.</p>
+                    <div class="service-features">
+                        <span class="feature-tag">Socialization</span>
+                        <span class="feature-tag">Supervised Play</span>
+                        <span class="feature-tag">Fresh Air</span>
+                    </div>
+                    <div class="service-price">$42/day</div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M14,6L10.25,11L13.1,14.8L11.5,16C9.81,13.75 7,10 7,10L1,18H23L14,6Z"/>
+                        </svg>
+                    </div>
+                    <h3>Trail Walks</h3>
+                    <p>Over 200 acres of private trails for endless canine adventures. Individual or group walks available for all energy levels.</p>
+                    <div class="service-features">
+                        <span class="feature-tag">Private Trails</span>
+                        <span class="feature-tag">200+ Acres</span>
+                        <span class="feature-tag">All Levels</span>
+                    </div>
+                    <div class="service-price">Included</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hours & Pricing Section -->
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <div class="pricing-content">
+                <div class="hours-section">
+                    <h3>Operating Hours</h3>
+                    <div class="hours-card">
+                        <div class="hours-item">
+                            <span class="day">Monday - Friday</span>
+                            <div class="times">
+                                <span>Drop-off: 7:00am - 9:00am</span>
+                                <span>Pick-up: 3:00pm - 6:00pm</span>
+                            </div>
+                        </div>
+                        <div class="hours-item">
+                            <span class="day">Saturday & Sunday</span>
+                            <div class="times">
+                                <span>Drop-off: 8:00am - 10:00am</span>
+                                <span>Pick-up: 8:00am - 5:00pm</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="pricing-section">
+                    <h3>Pricing <span class="price-note">(All prices include taxes)</span></h3>
+                    <div class="pricing-cards">
+                        <div class="price-card">
+                            <h4>Boarding</h4>
+                            <div class="price-list">
+                                <div class="price-item">
+                                    <span>Daily Rate</span>
+                                    <span class="price">$80.00</span>
+                                </div>
+                                <div class="price-item">
+                                    <span>7 nights</span>
+                                    <span class="price">$560.00</span>
+                                </div>
+                                <div class="price-item">
+                                    <span>14 nights</span>
+                                    <span class="price">$1,050.00</span>
+                                </div>
+                                <div class="price-item special">
+                                    <span>Second dog</span>
+                                    <span class="price">+$40.00</span>
+                                </div>
+                            </div>
+                            <p class="price-note">*Ask us about pricing for extended stays</p>
+                        </div>
+                        <div class="price-card">
+                            <h4>Daycare</h4>
+                            <div class="price-list">
+                                <div class="price-item">
+                                    <span>Daily Rate</span>
+                                    <span class="price">$42.00</span>
+                                </div>
+                                <div class="price-item special">
+                                    <span>Second dog</span>
+                                    <span class="price">25% off</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Requirements Section -->
+    <section class="requirements">
+        <div class="container">
+            <div class="requirements-grid">
+                <div class="requirements-card">
+                    <h3>What to Bring</h3>
+                    <ul class="checklist">
+                        <li>Bed & Blanket</li>
+                        <li>Favorite toys</li>
+                        <li>Special treats</li>
+                        <li>Leash</li>
+                        <li>Food & feeding instructions (if eating during stay)</li>
+                    </ul>
+                    <p class="note">Medication administration available for $5.00 per medication</p>
+                </div>
+                <div class="requirements-card">
+                    <h3>Required Documentation</h3>
+                    <ul class="checklist">
+                        <li>Bordetella vaccination</li>
+                        <li>Rabies vaccination</li>
+                        <li>Flea and tick control</li>
+                        <li>Spayed or neutered (puppies exempt)</li>
+                    </ul>
+                    <p class="note">All documentation must be current and verified</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="reviews">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">What Our Customers Say</h2>
+                <p class="section-subtitle">Don't just take our word for it - hear from happy pet parents</p>
+            </div>
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="review-stars">
+                        <span class="star">⭐</span>
+                        <span class="star">⭐</span>
+                        <span class="star">⭐</span>
+                        <span class="star">⭐</span>
+                        <span class="star">⭐</span>
+                    </div>
+                    <p class="review-text">
+                        "Great place! Owners are super friendly and my dog loves it here. Clean and tidy kennels. 
+                        Very reasonably priced. Would highly recommend."
+                    </p>
+                    <div class="review-author">
+                        <strong>Tracey Nader</strong>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">
+                        <span class="star">⭐</span>
+                        <span class="star">⭐</span>
+                        <span class="star">⭐</span>
+                        <span class="star">⭐</span>
+                        <span class="star">⭐</span>
+                    </div>
+                    <p class="review-text">
+                        "My dog Jack is a very high energy puppy (husky) and I was so nervous to see how he would do somewhere else. 
+                        He absolutely loved Redfern kennels! They give the dogs lots of exercise which is great! Highly recommended."
+                    </p>
+                    <div class="review-author">
+                        <strong>Satisfied Pet Parent</strong>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">
+                        <span class="star">⭐</span>
+                        <span class="star">⭐</span>
+                        <span class="star">⭐</span>
+                        <span class="star">⭐</span>
+                        <span class="star">⭐</span>
+                    </div>
+                    <p class="review-text">
+                        "My grandparents owned this place for many years and sold it to the most recent owners some time ago. 
+                        I miss this place and am happy it's going strong with a great upgraded facility :-)"
+                    </p>
+                    <div class="review-author">
+                        <strong>Matthew Cooper</strong>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Join Us for Happy Paws and Play!</h2>
+                <p class="section-subtitle">Ready to give your furry friend the best care? Get in touch with us today.</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12,11.5A2.5,2.5 0 0,1 9.5,9A2.5,2.5 0 0,1 12,6.5A2.5,2.5 0 0,1 14.5,9A2.5,2.5 0 0,1 12,11.5M12,2A7,7 0 0,0 5,9C5,14.25 12,22 12,22C12,22 19,14.25 19,9A7,7 0 0,0 12,2Z"/>
+                            </svg>
+                        </div>
+                        <h4>Address</h4>
+                        <p>2813 Lakefield Rd<br>Peterborough, ON K9J 6X5</p>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M6.62,10.79C8.06,13.62 10.38,15.94 13.21,17.38L15.41,15.18C15.69,14.9 16.08,14.82 16.43,14.93C17.55,15.3 18.75,15.5 20,15.5A1,1 0 0,1 21,16.5V20A1,1 0 0,1 20,21A17,17 0 0,1 3,4A1,1 0 0,1 4,3H7.5A1,1 0 0,1 8.5,4C8.5,5.25 8.7,6.45 9.07,7.57C9.18,7.92 9.1,8.31 8.82,8.59L6.62,10.79Z"/>
+                            </svg>
+                        </div>
+                        <h4>Phone</h4>
+                        <p><a href="tel:705-760-2413">705-760-2413</a></p>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M20,8L12,13L4,8V6L12,11L20,6M20,4H4C2.89,4 2,4.89 2,6V18A2,2 0 0,0 4,20H20A2,2 0 0,0 22,18V6C22,4.89 21.1,4 20,4Z"/>
+                            </svg>
+                        </div>
+                        <h4>Email</h4>
+                        <p><a href="mailto:redferndogresort@gmail.com">redferndogresort@gmail.com</a></p>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="phone" name="phone" placeholder="Your Phone">
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="dogName" name="dogName" placeholder="Your Dog's Name">
+                        </div>
+                        <div class="form-group">
+                            <select id="service" name="service">
+                                <option value="">Select a Service</option>
+                                <option value="boarding">Dog Boarding</option>
+                                <option value="daycare">Dog Daycare</option>
+                                <option value="consultation">Consultation</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" placeholder="Tell us about your dog and any special requirements..." rows="5"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <div class="logo-icon">
+                        <svg viewBox="0 0 60 60" class="dog-logo">
+                            <circle cx="30" cy="25" r="12" fill="#6B7C32"/>
+                            <ellipse cx="26" cy="22" rx="2" ry="3" fill="#fff"/>
+                            <ellipse cx="34" cy="22" rx="2" ry="3" fill="#fff"/>
+                            <circle cx="26" cy="22" r="1" fill="#333"/>
+                            <circle cx="34" cy="22" r="1" fill="#333"/>
+                            <ellipse cx="30" cy="28" rx="1.5" ry="2" fill="#333"/>
+                            <path d="M28 30 Q30 32 32 30" stroke="#333" stroke-width="1.5" fill="none"/>
+                            <ellipse cx="20" cy="18" rx="4" ry="6" fill="#6B7C32"/>
+                            <ellipse cx="40" cy="18" rx="4" ry="6" fill="#6B7C32"/>
+                            <ellipse cx="30" cy="40" rx="8" ry="4" fill="#6B7C32"/>
+                        </svg>
+                    </div>
+                    <div class="logo-text">
+                        <span class="logo-main">Redfern Dog Resort</span>
+                        <span class="logo-sub">Making a Difference, One Paw at a Time</span>
+                    </div>
+                </div>
+                <div class="footer-info">
+                    <p>Proudly serving the Peterborough community since 1972</p>
+                    <p>&copy; 2025 by Redfern Dog Resort. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
